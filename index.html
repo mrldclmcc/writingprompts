@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Writing Prompts</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #ffffff;
+            color: #000000;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 4rem;
+            gap: 2rem;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            flex: 1;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .icon-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+            position: relative;
+            opacity: 0.6;
+        }
+
+        .icon-btn:hover {
+            opacity: 1;
+            background: #f5f5f5;
+        }
+
+        .icon-btn:active {
+            transform: scale(0.95);
+        }
+
+        .icon-btn svg {
+            width: 20px;
+            height: 20px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+        }
+
+        .meta {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #999;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeIn 0.6s ease forwards 0.2s;
+            line-height: 1.6;
+        }
+        
+        .meta .category {
+            display: block;
+            margin-bottom: 0.25rem;
+            color: #666;
+        }
+        
+        .meta .subcategory {
+            display: block;
+            color: #999;
+        }
+
+        .prompt {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            margin-bottom: 3rem;
+            opacity: 0;
+            animation: fadeIn 0.6s ease forwards 0.4s;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 300px;
+            padding: 1.5rem;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            line-height: 1.8;
+            resize: vertical;
+            transition: all 0.2s ease;
+            opacity: 0;
+            animation: fadeIn 0.6s ease forwards 0.6s;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #000;
+            box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .copy-btn {
+            margin-top: 1.5rem;
+            padding: 0.875rem 2rem;
+            background: #000;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            opacity: 0;
+            animation: fadeIn 0.6s ease forwards 0.8s;
+        }
+
+        .copy-btn:hover {
+            background: #333;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .copy-btn:active {
+            transform: translateY(0);
+        }
+
+        .copy-btn.copied {
+            background: #4CAF50;
+        }
+
+        .menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(4px);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            z-index: 999;
+        }
+
+        .menu-overlay.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .menu-panel {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            max-width: 500px;
+            height: 100%;
+            background: #fff;
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+            overflow-y: auto;
+            box-shadow: -4px 0 24px rgba(0, 0, 0, 0.1);
+        }
+
+        .menu-panel.active {
+            transform: translateX(0);
+        }
+
+        .menu-header {
+            padding: 2rem;
+            border-bottom: 1px solid #e0e0e0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .menu-header h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .menu-content {
+            padding: 2rem;
+        }
+
+        .category-group {
+            margin-bottom: 2rem;
+        }
+
+        .category-title {
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            margin-top: 1rem;
+            color: #000;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #000;
+        }
+
+        .subcategory-group {
+            margin-bottom: 1.5rem;
+            padding-left: 1rem;
+        }
+
+        .subcategory-title {
+            font-size: 0.8rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #999;
+        }
+
+        .prompt-item {
+            padding: 0.75rem 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 0.875rem;
+            line-height: 1.4;
+            border: 1px solid transparent;
+        }
+
+        .prompt-item:hover {
+            background: #f5f5f5;
+            border-color: #e0e0e0;
+        }
+
+        .prompt-item:active {
+            transform: scale(0.98);
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 2rem 1.5rem;
+            }
+
+            h1 {
+                font-size: 1.25rem;
+            }
+
+            .prompt {
+                font-size: 1.125rem;
+            }
+
+            .menu-panel {
+                max-width: 100%;
+            }
+        }
+
+        .tooltip {
+            position: absolute;
+            bottom: 100%;
+            right: 0;
+            background: #000;
+            color: #fff;
+            padding: 0.5rem 0.75rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s ease;
+            margin-bottom: 0.5rem;
+        }
+
+        .icon-btn:hover .tooltip {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Creative Writing Prompts</h1>
+            <div class="header-actions">
+                <button class="icon-btn" id="shuffleBtn" aria-label="Random prompt">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>
+                    </svg>
+                    <span class="tooltip">Random</span>
+                </button>
+                <button class="icon-btn" id="menuBtn" aria-label="Browse prompts">
+                    <svg viewBox="0 0 24 24">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <span class="tooltip">Browse</span>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <div class="meta" id="meta"></div>
+            <div class="prompt" id="prompt"></div>
+            <textarea id="response" placeholder="Begin writing..."></textarea>
+            <button class="copy-btn" id="copyBtn">Copy All</button>
+        </main>
+    </div>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <div class="menu-panel" id="menuPanel">
+        <div class="menu-header">
+            <h2>Browse Prompts</h2>
+            <button class="icon-btn" id="closeMenuBtn" aria-label="Close menu">
+                <svg viewBox="0 0 24 24">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="menu-content" id="menuContent"></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+    <script>
+        const promptsData = `category,sub_category,prompt_exercise
+"Category 1: Form and Structure Imitation","Instructional & Procedural","Write a fictional or non-fictional piece structured entirely as a How-To Guide or Instruction Manual (e.g., 'How To Become a Writer,' 'A Guide to Fooling Yourself,' 'How to Date a White Guy,' 'How to Measure Your Breast Size,' 'How to Skin a Bird,' 'How to Be Another Person in 5 Days,' 'How to Explore a Graveyard'). Use the formal structure to carry a narrative or reveal something about the narrator, making the resulting artifact more authentic than the original form it mimics."
+"Category 1: Form and Structure Imitation","Instructional & Procedural","Write a safety manual or procedural document, such as 'A Manual for Surviving an Accidental Drowning,' 'Instructions for Extinction,' a sleep training guide ('After Your Milk Comes In'), a parenting how-to ('Parenting 101'), or an etiquette guide ('The Etiquette of Adultery'), infusing the standardized steps with narrative depth."
+"Category 1: Form and Structure Imitation","Instructional & Procedural","Write a piece structured as rules for a game, such as 'Rules and Regulations for Benehmen!, the German Board Game of Discipline' or 'A Game of Clue,' where the rules convey a hidden story or metaphor about behavior."
+"Category 1: Form and Structure Imitation","Instructional & Procedural","Write an instruction booklet or a self-help pamphlet that, by following its structure, tells a narrative."
+"Category 1: Form and Structure Imitation","Correspondence & Epistolary Forms","Write a piece in the form of a letter, exploring various specific types of correspondence: a love letter, a break-up letter, a cover letter, a rejection letter, an open letter, a letter to a government agent, fan mail, or correspondence regarding a traffic ticket or customer complaint/product refund request."
+"Category 1: Form and Structure Imitation","Correspondence & Epistolary Forms","Utilize short correspondence forms to tell a story, such as potential postcards, a sympathy card, a congratulations card, a newsletter (e.g., 'The San Diego Snake Company's September Newsletter'), or a wedding announcement."
+"Category 1: Form and Structure Imitation","Correspondence & Epistolary Forms","Write a narrative using digital communication formats, such as email correspondence, Twitter dialogue, or a Twitter DM chat."
+"Category 1: Form and Structure Imitation","Correspondence & Epistolary Forms","Write an announcement regarding a 'conscious uncoupling,' using it as a template to explore narrative."
+"Category 1: Form and Structure Imitation","Media & Biographical Forms","Write a piece structured as an interview or profile, such as a 'Brief Interview with Hideous Men,' an 'Interview With a Moron,' or an 'Office Women: Three Portraits and Thirteen Questions,' revealing a story through the Q&A format."
+"Category 1: Form and Structure Imitation","Media & Biographical Forms","Write a short piece using specialized biographical forms like a third-person bio, an unauthorized biography, or an immigration interview transcript."
+"Category 1: Form and Structure Imitation","Media & Biographical Forms","Write a classified ad, personals ad (e.g., from a dating website), an Ebay listing (e.g., 'Writer Michael Martone's Leftover Water'), an advertorial, a listserve thread, a missing pet flyer, or a missing person poster that tells a story."
+"Category 1: Form and Structure Imitation","Media & Biographical Forms","Write a piece in the format of a death announcement, such as an obituary, a eulogy, or an epitaph."
+"Category 1: Form and Structure Imitation","Media & Biographical Forms","Write a piece using the structure of a resume, a 'Life Story' outline, or holy scriptures (e.g., 'The Jesus Stories')."
+"Category 1: Form and Structure Imitation","Academic & Pedagogical Structures","Use academic forms to deliver a narrative: a prospectus, a high school essay, an English class essay, a book report, a syllabus, a field report, a conference presentation, or notes on teaching."
+"Category 1: Form and Structure Imitation","Academic & Pedagogical Structures","Write a piece in the form of a grammar exercise, such as 'Conjugate ""to be"", using complete sentences,' where the resulting sentences tell a coherent story."
+"Category 1: Form and Structure Imitation","Academic & Pedagogical Structures","Write a school journal, a science project description, a book review, a white paper, or an analysis of initial conditions."
+"Category 1: Form and Structure Imitation","Legal, Official, & Administrative Documents","Write a story framed by a legal document: a Will and Testament, a marital contract (prenup), a legal appeal, an estate inventory, or a divorce decree."
+"Category 1: Form and Structure Imitation","Legal, Official, & Administrative Documents","Use official reports as a structure: a police report, a security incident report, a noise complaint, a suspicious wildlife activity report, a workplace employee assessment, a nonprofit donor report, or a business plan."
+"Category 1: Form and Structure Imitation","Legal, Official, & Administrative Documents","Write an eviction notice, an application for political asylum, or a currency transaction report for a large bank withdrawal/deposit."
+"Category 1: Form and Structure Imitation","Reference & Indexical Forms","Write a piece in the form of an index (e.g., 'The Index,' 'An Index of How Our Family Was Killed'), a glossary, a lexicon (e.g., 'Words for Snow'), a dictionary excerpt, or a compendium."
+"Category 1: Form and Structure Imitation","Reference & Indexical Forms","Write a narrative structured as a component of a book (paratext): an Acknowledgement, a Table of Contents, a Liner Note, a Contributor's Note, a Disclaimer, an Introduction, or a Note on the Type."
+"Category 1: Form and Structure Imitation","Reference & Indexical Forms","Write a fictional encyclopedia entry or Wikipedia entry."
+"Category 1: Form and Structure Imitation","Scientific, Medical, & Theoretical Forms","Write a narrative using scientific or medical reporting forms: a case study ('Phantoms'), a measurement scale ('The Pain Scale'), a statistical compendium, a medical discharge report, or a psych evaluation."
+"Category 1: Form and Structure Imitation","Scientific, Medical, & Theoretical Forms","Write a piece structured as theoretical problems for self-study, a math theorem and notes, a variant table, or a drug facts reference."
+"Category 1: Form and Structure Imitation","Surveys, Lists, & Catalogs","Write a piece as a customer satisfaction survey, a questionnaire, or a quiz (e.g., 'Parent Readiness Quiz,' 'Can This Troubled Marriage Be Saved?: A Quiz') that tells a personal story through the responses."
+"Category 1: Form and Structure Imitation","Surveys, Lists, & Catalogs","Write a story using itemized lists: a recipe, a seasonal advice column, safety tips ('To Reduce Your Likelihood of Murder'), a to-do list, a shopping list, a list of things done after rejections, a list of physical injuries ('12 Things I Can Tell You About Cutting'), or a list of discarded notions."
+"Category 1: Form and Structure Imitation","Surveys, Lists, & Catalogs","Write a list detailing '25 Reasons to Attend the Gala,' or 'Things That Went Wrong Thus Far,' structuring the items to form a continuous narrative."
+"Category 1: Form and Structure Imitation","Surveys, Lists, & Catalogs","Write a narrative structured as a credit card statement ('Recent Activity'), a list of remarks made by an immigrant mother about babies, or a publisher's spring catalog."
+"Category 1: Form and Structure Imitation","Surveys, Lists, & Catalogs","Write a personal fitness goals questionnaire, a Hobby Lobby supply room inventory, or a list of '20 epigraphs I almost put in a poetry chapbook before I stopped huffing bath salts.'"
+"Category 1: Form and Structure Imitation","Surveys, Lists, & Catalogs","Write a list of 'fortune cookie fortunes that actually happened' or '22 things you did instead of writing a memoir.'"
+"Category 1: Form and Structure Imitation","Journal & Log Forms","Write a narrative structured as a journal or log: a diary entry, a Captain's log, a Pilot's log, a nightly log (e.g., 'The Noises from the Neighbors Upstairs'), a travel diary, or a dream journal."
+"Category 1: Form and Structure Imitation","Web & Media Forms","Write a fictional piece structured as a website, a Google Map entry, a Facebook post with comments, spam, a Nextdoor.com post, an internet banner, a YouTube comment, or a subreddit chat transcript."
+"Category 1: Form and Structure Imitation","Transcripts & Speeches","Write a narrative using a transcript format: a TV transcript, a dictation transcript, an informational video transcript, a phone text transcript, or 'Why I didn't graduate' graduation speech transcript."
+"Category 1: Form and Structure Imitation","Transcripts & Speeches","Write a piece structured as a keynote speech, a political stump speech, lecture notes, or neighborhood garden club monthly minutes."
+"Category 1: Form and Structure Imitation","Exhibits & Catalogs","Write a narrative structured as a museum exhibit brochure (e.g., 'The Extinction Museum: Exhibit #71'), an ancient text, or an Artist Statement."
+"Category 1: Form and Structure Imitation","Miscellaneous Administrative Forms","Write a piece structured as a retirement community newsletter, a GoFundMe profile, World of Warcraft guild rules, a Ketosis and Halitosis report, or an Amazon.com wedding registry."
+"Category 2: Core Craft Elements and Techniques","Stylistic Manipulation","Write a poem or prose piece of a specified length (x lines or x words) using words of only one syllable."
+"Category 2: Core Craft Elements and Techniques","Stylistic Manipulation","Write a flash fiction piece that uses conduplicatio (repeating the same word or phrase) repeatedly as a tool to build motion and texture throughout the narrative."
+"Category 2: Core Craft Elements and Techniques","Stylistic Manipulation","Write a flash fiction piece using parataxis, where all sentences carry the same weight, using few clauses or subordinating conjunctions, achieving a flat, declarative, and often bleak tone."
+"Category 2: Core Craft Elements and Techniques","Stylistic Manipulation","Write a flash fiction piece using hypotaxis, ensuring clauses are subordinated to one another to clearly point out what the reader should focus on, giving an emotional or hierarchical weight to the information."
+"Category 2: Core Craft Elements and Techniques","Stylistic Manipulation","Choose an abandoned draft of a poem and revise it by changing its title. Observe how creating a new title raises the tension and provides a new frame for the reader to enter the poem."
+"Category 2: Core Craft Elements and Techniques","Stylistic Manipulation","Revise and edit a recent piece of prose with an eye to removing 'emotional artifice'—platitudes or generalized feelings that hide central depth, complexity, or fear."
+"Category 2: Core Craft Elements and Techniques","Point of View & Voice","Write a story in the persona of a character from mythology or fairy tales."
+"Category 2: Core Craft Elements and Techniques","Point of View & Voice","Write your obituary from the perspective of a pet dog or cat."
+"Category 2: Core Craft Elements and Techniques","Point of View & Voice","Write in the voice of a character with whom you are in conflict or someone who disturbs, worries, or is mysterious to you. Use a situation you don't understand."
+"Category 2: Core Craft Elements and Techniques","Point of View & Voice","Name your alter-ego, describe her in detail, and then write a piece entirely in that voice."
+"Category 2: Core Craft Elements and Techniques","Point of View & Voice","Write a story from the perspective of one speaker that shows the character changing through their voice. Focus on how the character sees the world to demonstrate their evolution."
+"Category 2: Core Craft Elements and Techniques","Point of View & Voice","Write a story about an ordinary event from the perspective of an animal (e.g., a cockroach, a puppy, a dragonfly)."
+"Category 2: Core Craft Elements and Techniques","Point of View & Voice","Experiment with Reader/Protagonist close third person point of view."
+"Category 2: Core Craft Elements and Techniques","Structural & Pacing Shifts","Write a scene or narrative using a descriptive pause—an abrupt interruption that draws attention to surface or texture, changing the pace or movement of the scene."
+"Category 2: Core Craft Elements and Techniques","Structural & Pacing Shifts","Write a story that takes place over exactly six real-time seconds."
+"Category 2: Core Craft Elements and Techniques","Structural & Pacing Shifts","Write many repetitions of the same scene, with minor adjustments each time, but let one version pivot from banal to grand."
+"Category 2: Core Craft Elements and Techniques","Structural & Pacing Shifts","Write a story that has no conflict, using the exercise to understand what conflict truly is."
+"Category 2: Core Craft Elements and Techniques","Structural & Pacing Shifts","Make use of flash-forward (prolepsis), interrupting the current narrative time to advance the plot forward in time."
+"Category 2: Core Craft Elements and Techniques","Structural & Pacing Shifts","Write a flash fiction piece where rich memory from childhood is the priming description, and then shift gear abruptly to a second character and dialogue. This shift should create the story."
+"Category 2: Core Craft Elements and Techniques","Structural & Pacing Shifts","Write a flash fiction piece that exhibits or makes use of the moment *before* lying or confessing love, where everything signifies and memory sharpens."
+"Category 2: Core Craft Elements and Techniques","Structural & Pacing Shifts","Write about Rilke's belief 'in the possibility of love in a climate of death,' focusing on what this concept looks like in a narrative context."
+"Category 2: Core Craft Elements and Techniques","Imagery and Detail","Write about a photograph you love. Describe it in detail, focusing only on what you can see inside the frame, without mentioning that it is a photograph."
+"Category 2: Core Craft Elements and Techniques","Imagery and Detail","Describe a house from your childhood using synesthesia, mingling sounds, colors, tastes, and touch in the descriptions."
+"Category 2: Core Craft Elements and Techniques","Imagery and Detail","Describe a room (perhaps a dull classroom) from the perspective of a parent who has just found out their child was killed in war, demonstrating how we 'see feelingly.'"
+"Category 2: Core Craft Elements and Techniques","Imagery and Detail","Write a poem that differentiates between a detail (a dandelion on the sidewalk) and an image (a dandelion inked on a friend's bicep that moves with her body)."
+"Category 2: Core Craft Elements and Techniques","Imagery and Detail","Focus on using controlled, powerful details to compress a short narrative of up to three pages, aiming for reverberation rather than extensive plot."
+"Category 2: Core Craft Elements and Techniques","Dialogue Focus","Write a story entirely in dialogue, letting the speech acts convey a sense of motion, plot advancement, or character revelation (e.g., two friends burying a body, a couple deciding against marriage)."
+"Category 2: Core Craft Elements and Techniques","Dialogue Focus","Write a story in which a protagonist's hidden identity is only revealed through subtle clues in dialogue and physical gestures (the 'show, don't tell' technique)."
+"Category 3: Subjective and Thematic Exploration","Intimate Self-Revelation","Write about an obsession."
+"Category 3: Subjective and Thematic Exploration","Intimate Self-Revelation","Start a piece with the line: 'I never told my mother...'"
+"Category 3: Subjective and Thematic Exploration","Intimate Self-Revelation","Write an apology."
+"Category 3: Subjective and Thematic Exploration","Intimate Self-Revelation","Write about a memory that you (the real or a fictive you) carry alone."
+"Category 3: Subjective and Thematic Exploration","Intimate Self-Revelation","Tell a story about your name."
+"Category 3: Subjective and Thematic Exploration","Intimate Self-Revelation","Start a piece with the line: 'The last time I saw [put a name here]...'"
+"Category 3: Subjective and Thematic Exploration","Intimate Self-Revelation","Write a piece where self-revelation fails because the personal voice does not scrutinize the connection between observer and observed. Write this on your wrist in black pen, look at your family, and smile."
+"Category 3: Subjective and Thematic Exploration","Intimate Self-Revelation","Write a flash fiction piece or list flash about something you did to get attention as a child. If you were 'perfect,' write a list flash of things other kids did to get attention, using that list as the title without commenting on it in the text."
+"Category 3: Subjective and Thematic Exploration","Psychological and Emotional States","Write about guilt without using that word. Pull three random objects from a dresser drawer (e.g., a broken necklace, red silk panties, an expired driver's license) and include all three (as any part of speech) in a poem or short-short essay. End with a question you do *not* know the answer to."
+"Category 3: Subjective and Thematic Exploration","Psychological and Emotional States","Choose an organ from your body (but do not name it). Allow the organ to describe how it feels living inside your body."
+"Category 3: Subjective and Thematic Exploration","Psychological and Emotional States","Develop a metaphor that turns an emotion (like 'worry') into a character (e.g., 'Worry grew between them like a son')."
+"Category 3: Subjective and Thematic Exploration","Psychological and Emotional States","Write a piece in which the edge between rumor and reality is blurred or revealed as negligible."
+"Category 3: Subjective and Thematic Exploration","Psychological and Emotional States","Write about a challenging moment you faced recently and the insights you took away from it, demonstrating how stories develop from small moments."
+"Category 3: Subjective and Thematic Exploration","Psychological and Emotional States","Write about what you always knew, or sensed, without ever having learned."
+"Category 3: Subjective and Thematic Exploration","Psychological and Emotional States","Write a story that undermines something you believe in."
+"Category 3: Subjective and Thematic Exploration","Scrutiny of Self and Social Scripts","Recollect five events from any point in your life where your behavior aimed to please or conform with social scripts. Write them down as lists, including details, and then choose one to develop into a poem with an eye toward the strangest estrangement."
+"Category 3: Subjective and Thematic Exploration","Scrutiny of Self and Social Scripts","Write into or about a space in which you (or someone you love) enacted 'cool-girlness' (a persona designed to please or conform to the male gaze). Look in the mirror, acknowledge your performance, and tell the story without writing about someone you hate or resent."
+"Category 3: Subjective and Thematic Exploration","Scrutiny of Self and Social Scripts","Write an essay that catalogs a history of your physical injuries and explores how you have confronted adversity ('Scarification'). Identify similarities that connect the various accounts and trace any narrative arc in this register."
+"Category 3: Subjective and Thematic Exploration","Trauma and Adversity","When dealing with a traumatic event, write instead about the before or the after. Describe the self (how you looked, walked, thought) before the event, and then write a new piece describing the self after the event, using context and who you have become to help find the story."
+"Category 3: Subjective and Thematic Exploration","Trauma and Adversity","Write an essay that explores what it means to 'live past the end of your myth' by recounting what occurred after a personal catastrophe. Detail how your sense of self begins to shift in the wake of a new life."
+"Category 3: Subjective and Thematic Exploration","Trauma and Adversity","For your notebook, sketch what recollections constitute your family identity (nuclear and extended). Then sketch the elisions—the things no one discusses, the forgetting which prevents conflict. Identify who is asked to sacrifice most to maintain these elisions and who is the beneficiary. Play with the words collision, collusion, and elision."
+"Category 3: Subjective and Thematic Exploration","Trauma and Adversity","Write a piece where the secret, unrevealed epigraph is Sigmund Freud's statement: 'Our own death is indeed, unimaginable, and whenever we make the attempt to imagine it we can perceive that we really survive as spectators.'"
+"Category 4: Source Material Transformation and Juxtaposition","Literary/Textual Inspiration","Choose a poem you love and write your own version of it ('New Bones'), following the original structure (e.g., meter, rhyme scheme, stanzas) while adding a new perspective or narrative."
+"Category 4: Source Material Transformation and Juxtaposition","Literary/Textual Inspiration","Use a line or fragment from a writer (e.g., 'How about the deity responsible for me?—why should it not move me through the realm, escort me to the other side of the predicament?'; 'Get myself endeared I should, endorsed with a day in mind. This day in Wednesday.'; 'An entire formula for feeling good...') as a starting point for a poem, essay, or fiction piece."
+"Category 4: Source Material Transformation and Juxtaposition","Literary/Textual Inspiration","Write an essay about a book that was a formative influence on you as a writer. Detail what helped you see yourself or your writing in a new way."
+"Category 4: Source Material Transformation and Juxtaposition","Literary/Textual Inspiration","Write a piece inspired by the structure and intent of Soren Kierkegaard's concept of forgetting and Lewis Hyde's 'Consignment Boutique of Forgetting.' Sketch a notebook entry describing objects on the shelves of this boutique and the memories attached to them, marked for sale. This can lead to a list poem, essay, or short fiction about the disputed value of individual memories."
+"Category 4: Source Material Transformation and Juxtaposition","Conceptual and Philosophical","Pick an identity group in which you participate (e.g., Catholic Church, Southerner, academic) and take notes on the potential events or loci of 'chosen trauma' (an identity-forming ancestral calamity whose memory mixes history and passionate feeling). Alternately, write a brief sketch or fictional interview with a Civil War reenactment participant from a Confederate-identifying point of view, noting their lexicon and references to transcendent experience."
+"Category 4: Source Material Transformation and Juxtaposition","Conceptual and Philosophical","Apply the logic of myth to unstable personal or public narratives ('Mythological memory'). Frame a personal tangle as an easy way to divine meaning, perhaps referencing Orpheus or Salome."
+"Category 4: Source Material Transformation and Juxtaposition","Conceptual and Philosophical","Write a list poem, an incantation, or outline a curriculum for an ars oblivionis ('an art for loosening the hand of collective thought'), inspired by the paradoxical relationship between forgiveness, vengeance, and forgetting."
+"Category 4: Source Material Transformation and Juxtaposition","Conceptual and Philosophical","Write a poem about the metonym for the place you call home (e.g., the mango in diasporic literature). The poem should embrace and complicate what that symbol represents."
+"Category 4: Source Material Transformation and Juxtaposition","Conceptual and Philosophical","Write a series of scenes in a personal essay that illustrate a time in your life when you were bewildered. Explore how bewilderment can act as an approach to resolve the unresolvable and what you learned from being perplexed."
+"Category 4: Source Material Transformation and Juxtaposition","Conceptual and Philosophical","Write a poem that sets up an argument in the first sentence and then proceeds to test that thesis through rhetorical devices and concrete imagery."
+"Category 4: Source Material Transformation and Juxtaposition","Conceptual and Philosophical","Write a poem in a strict poetic form, like a villanelle, where the repeating lines (the first and third) are recontextualized to show a scenario of self-entrapment or complicity, offering instructions to demonstrate that the 'door was never shut.'"
+"Category 4: Source Material Transformation and Juxtaposition","Formal and Rhetorical Argument","Choose a form of entertainment that is often considered ordinary (like wrestling) and write an essay arguing that it has deeper, artistic merit ('In Praise')."
+"Category 4: Source Material Transformation and Juxtaposition","Formal and Rhetorical Argument","If you were to write a manifesto describing your preferences for writing an essay, what would you call it? Write a short manifesto that explains how you came to your writing style and includes a metaphor that best describes your intentions (e.g., like hard candy or peeling an onion)."
+"Category 4: Source Material Transformation and Juxtaposition","Formal and Rhetorical Argument","Write a poem without line breaks, known as a prose poem. Focus on making the prose sing rather than merely explain, challenging the habitual expectation that prose will explain."
+"Category 4: Source Material Transformation and Juxtaposition","Formal and Rhetorical Argument","Write an essay using hyperpersonal information and narrative, presented as subverted advice or a 'how-to' that is theoretically impossible to follow ('Op-ed / Social Commentary' style)."
+"Category 4: Source Material Transformation and Juxtaposition","Art and Nature Observation","Commune with nature and write an essay about a time you found knowledge in that encounter ('Foraging'). Reflect on how the experience affected your relationship with nature."
+"Category 4: Source Material Transformation and Juxtaposition","Art and Nature Observation","Using questions from a nature study handbook (e.g., 'How does a hen look when standing in the rain?'), write a poem, integrating your own experiences to reflect on the concepts raised by the questions."
+"Category 4: Source Material Transformation and Juxtaposition","Art and Nature Observation","Pick a detail from a painting (e.g., RB Kitaj's 'Land of Lakes'), inspired by another detail, and write a poem titled after a related piece. Use the colors and objects in the detail to describe a scene that is being recollected by a speaker in the future, focusing on feelings and wishes rather than action."
+"Category 4: Source Material Transformation and Juxtaposition","Juxtaposition and Contradiction","Juxtapose Karl Marx's favorite virtue in women (weakness) with his favorite virtue in men (strength) as the basis for a dialogue between Marx and his wife, Jenny von Westphalen."
+"Category 4: Source Material Transformation and Juxtaposition","Juxtaposition and Contradiction","Write a poem or story using a moment of slight gap between yourself and the world as the central event."
+"Category 4: Source Material Transformation and Juxtaposition","Juxtaposition and Contradiction","Write about Rilke's belief 'in the possibility of love in a climate of death,' focusing on what this concept looks like in a narrative context."
+"Category 4: Source Material Transformation and Juxtaposition","Overlooked Narratives","Write a story that steps into the life of an overlooked character from fiction or literary history (e.g., Branwell Bronte). Explore what you imagine as their true personality and how it differs from established narratives."
+"Category 5: Constraint and Process Alteration","Word/Length Constraints","Perform the 200/50 Exercise: Write a piece of exactly 200 words, broken into four segments of no more than 50 words each. The constraints are designed to enforce rising action and overcome writerly self-consciousness, allowing a 'less conscious, more playful part' of the mind to step forward."
+"Category 5: Constraint and Process Alteration","Word/Length Constraints","Write the first five hundred words for an Orwellian story or novel that establishes the new rules for an alternate reality, focusing on creating tension, setting, and tone in a compressed space."
+"Category 5: Constraint and Process Alteration","Word/Length Constraints","Write a short short story of up to three pages that compresses a narrative through controlled, powerful details."
+"Category 5: Constraint and Process Alteration","Composition Method Constraints","Dictate the first draft of a story into a phone without stopping or proofreading to encourage messiness and break apart your usual writing process."
+"Category 5: Constraint and Process Alteration","Composition Method Constraints","Write a poem in a column format (a narrow space), describing how you are affected by certain types of weather, to reflect a feeling of being confined."
+"Category 5: Constraint and Process Alteration","Composition Method Constraints","Write two paragraphs about the same topic, one 'walled' (dense, enclosed), the other 'fenestrated' (allowing light and white space, writing through a window opening), noticing your use of spacing and punctuation."
+"Category 5: Constraint and Process Alteration","Narrative Advancement Constraints","Advance a flash fiction narrative through a scavenger hunt."
+"Category 5: Constraint and Process Alteration","Narrative Advancement Constraints","Advance a flash fiction narrative using the incremental measure of a pedometer or daily footsteps."
+"Category 5: Constraint and Process Alteration","Narrative Advancement Constraints","Advance a flash fiction narrative through detention notices."
+"Category 5: Constraint and Process Alteration","Narrative Advancement Constraints","Advance a flash fiction narrative through train stations along a coast you wanted to visit, or have visited."
+"Category 5: Constraint and Process Alteration","Narrative Advancement Constraints","Advance a flash fiction narrative through French words learned during a childhood sabbatical."
+"Category 5: Constraint and Process Alteration","Narrative Advancement Constraints","Advance a flash fiction narrative through song lyrics (even banal ones like 'Happy Birthday')."
+"Category 5: Constraint and Process Alteration","Narrative Advancement Constraints","Advance a flash fiction narrative through the dance steps of a traditional folk dance, using the sequence to play with imagery from another time and place."
+"Category 5: Constraint and Process Alteration","Setting Constraints","Write a story that begins in an unusual setting (e.g., inside the belly of a whale, as in *The Swallowed Man*). Use a first-person perspective to slowly unfurl the narrative, telling the reader how and why the protagonist is found there, maintaining a sense of determination and urgency."
+"Category 5: Constraint and Process Alteration","Setting Constraints","Write a story focusing on an interior setting (e.g., 'The basement')."
+"Category 5: Constraint and Process Alteration","Setting Constraints","Write a scene that takes place in a setting as a character or protagonist (e.g., your childhood bedroom, the backseat of a car, a secret hide-out in the woods). Make a list of sensory impressions and use verbs to convey the setting's feel, empowering or disempowering it by degrees of immersiveness."`;
+
+        let prompts = [];
+        let currentPrompt = null;
+
+        // Parse CSV data
+        Papa.parse(promptsData, {
+            header: true,
+            skipEmptyLines: true,
+            complete: function(results) {
+                prompts = results.data;
+                buildMenu();
+                displayPrompt(getRandomPrompt());
+            }
+        });
+
+        function getRandomPrompt() {
+            return prompts[Math.floor(Math.random() * prompts.length)];
+        }
+
+        function displayPrompt(prompt) {
+            currentPrompt = prompt;
+            const metaEl = document.getElementById('meta');
+            metaEl.innerHTML = `<span class="category">${prompt.category}</span><span class="subcategory">${prompt.sub_category}</span>`;
+            document.getElementById('prompt').textContent = prompt.prompt_exercise;
+            document.getElementById('response').value = '';
+        }
+
+        function organizePromptsByCategory() {
+            const organized = {};
+            prompts.forEach(prompt => {
+                if (!organized[prompt.category]) {
+                    organized[prompt.category] = {};
+                }
+                if (!organized[prompt.category][prompt.sub_category]) {
+                    organized[prompt.category][prompt.sub_category] = [];
+                }
+                organized[prompt.category][prompt.sub_category].push(prompt);
+            });
+            return organized;
+        }
+
+        function buildMenu() {
+            const organized = organizePromptsByCategory();
+            const menuContent = document.getElementById('menuContent');
+            menuContent.innerHTML = '';
+
+            Object.keys(organized).sort().forEach(category => {
+                const categoryDiv = document.createElement('div');
+                categoryDiv.className = 'category-group';
+                
+                const categoryTitle = document.createElement('div');
+                categoryTitle.className = 'category-title';
+                categoryTitle.textContent = category;
+                console.log('Category:', category); // Debug
+                categoryDiv.appendChild(categoryTitle);
+
+                Object.keys(organized[category]).sort().forEach(subCategory => {
+                    const subCategoryDiv = document.createElement('div');
+                    subCategoryDiv.className = 'subcategory-group';
+                    
+                    const subCategoryTitle = document.createElement('div');
+                    subCategoryTitle.className = 'subcategory-title';
+                    subCategoryTitle.textContent = subCategory;
+                    console.log('  Subcategory:', subCategory); // Debug
+                    subCategoryDiv.appendChild(subCategoryTitle);
+
+                    organized[category][subCategory].forEach((prompt, index) => {
+                        const promptItem = document.createElement('div');
+                        promptItem.className = 'prompt-item';
+                        promptItem.textContent = prompt.prompt_exercise.substring(0, 100) + (prompt.prompt_exercise.length > 100 ? '...' : '');
+                        promptItem.addEventListener('click', () => {
+                            displayPrompt(prompt);
+                            closeMenu();
+                        });
+                        subCategoryDiv.appendChild(promptItem);
+                    });
+
+                    categoryDiv.appendChild(subCategoryDiv);
+                });
+
+                menuContent.appendChild(categoryDiv);
+            });
+            
+            console.log('Total categories:', Object.keys(organized).length); // Debug
+        }
+
+        function openMenu() {
+            document.getElementById('menuOverlay').classList.add('active');
+            document.getElementById('menuPanel').classList.add('active');
+        }
+
+        function closeMenu() {
+            document.getElementById('menuOverlay').classList.remove('active');
+            document.getElementById('menuPanel').classList.remove('active');
+        }
+
+        document.getElementById('shuffleBtn').addEventListener('click', () => {
+            displayPrompt(getRandomPrompt());
+        });
+
+        document.getElementById('menuBtn').addEventListener('click', openMenu);
+        document.getElementById('closeMenuBtn').addEventListener('click', closeMenu);
+        document.getElementById('menuOverlay').addEventListener('click', closeMenu);
+
+        document.getElementById('copyBtn').addEventListener('click', async () => {
+            const response = document.getElementById('response').value;
+            const text = `Category: ${currentPrompt.category}
+Sub-category: ${currentPrompt.sub_category}
+
+Prompt:
+${currentPrompt.prompt_exercise}
+
+Response:
+${response}`;
+
+            try {
+                await navigator.clipboard.writeText(text);
+                const btn = document.getElementById('copyBtn');
+                btn.textContent = 'Copied!';
+                btn.classList.add('copied');
+                setTimeout(() => {
+                    btn.textContent = 'Copy All';
+                    btn.classList.remove('copied');
+                }, 2000);
+            } catch (err) {
+                console.error('Failed to copy:', err);
+            }
+        });
+    </script>
+</body>
+</html>
