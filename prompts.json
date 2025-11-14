@@ -1,0 +1,617 @@
+[
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Instructional & Procedural",
+    "prompt_exercise": "Write a fictional or non-fictional piece structured entirely as a How-To Guide or Instruction Manual (e.g., 'How To Become a Writer,' 'A Guide to Fooling Yourself,' 'How to Date a White Guy,' 'How to Measure Your Breast Size,' 'How to Skin a Bird,' 'How to Be Another Person in 5 Days,' 'How to Explore a Graveyard'). Use the formal structure to carry a narrative or reveal something about the narrator, making the resulting artifact more authentic than the original form it mimics."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Instructional & Procedural",
+    "prompt_exercise": "Write a safety manual or procedural document, such as 'A Manual for Surviving an Accidental Drowning,' 'Instructions for Extinction,' a sleep training guide ('After Your Milk Comes In'), a parenting how-to ('Parenting 101'), or an etiquette guide ('The Etiquette of Adultery'), infusing the standardized steps with narrative depth."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Instructional & Procedural",
+    "prompt_exercise": "Write a piece structured as rules for a game, such as 'Rules and Regulations for Benehmen!, the German Board Game of Discipline' or 'A Game of Clue,' where the rules convey a hidden story or metaphor about behavior."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Instructional & Procedural",
+    "prompt_exercise": "Write an instruction booklet or a self-help pamphlet that, by following its structure, tells a narrative."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Correspondence & Epistolary Forms",
+    "prompt_exercise": "Write a piece in the form of a letter, exploring various specific types of correspondence: a love letter, a break-up letter, a cover letter, a rejection letter, an open letter, a letter to a government agent, fan mail, or correspondence regarding a traffic ticket or customer complaint/product refund request."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Correspondence & Epistolary Forms",
+    "prompt_exercise": "Utilize short correspondence forms to tell a story, such as potential postcards, a sympathy card, a congratulations card, a newsletter (e.g., 'The San Diego Snake Company's September Newsletter'), or a wedding announcement."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Correspondence & Epistolary Forms",
+    "prompt_exercise": "Write a narrative using digital communication formats, such as email correspondence, Twitter dialogue, or a Twitter DM chat."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Correspondence & Epistolary Forms",
+    "prompt_exercise": "Write an announcement regarding a 'conscious uncoupling,' using it as a template to explore narrative."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Media & Biographical Forms",
+    "prompt_exercise": "Write a piece structured as an interview or profile, such as a 'Brief Interview with Hideous Men,' an 'Interview With a Moron,' or an 'Office Women: Three Portraits and Thirteen Questions,' revealing a story through the Q&A format."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Media & Biographical Forms",
+    "prompt_exercise": "Write a short piece using specialized biographical forms like a third-person bio, an unauthorized biography, or an immigration interview transcript."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Media & Biographical Forms",
+    "prompt_exercise": "Write a classified ad, personals ad (e.g., from a dating website), an Ebay listing (e.g., 'Writer Michael Martone's Leftover Water'), an advertorial, a listserve thread, a missing pet flyer, or a missing person poster that tells a story."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Media & Biographical Forms",
+    "prompt_exercise": "Write a piece in the format of a death announcement, such as an obituary, a eulogy, or an epitaph."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Media & Biographical Forms",
+    "prompt_exercise": "Write a piece using the structure of a resume, a 'Life Story' outline, or holy scriptures (e.g., 'The Jesus Stories')."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Academic & Pedagogical Structures",
+    "prompt_exercise": "Use academic forms to deliver a narrative: a prospectus, a high school essay, an English class essay, a book report, a syllabus, a field report, a conference presentation, or notes on teaching."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Academic & Pedagogical Structures",
+    "prompt_exercise": "Write a piece in the form of a grammar exercise, such as 'Conjugate \"to be\", using complete sentences,' where the resulting sentences tell a coherent story."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Academic & Pedagogical Structures",
+    "prompt_exercise": "Write a school journal, a science project description, a book review, a white paper, or an analysis of initial conditions."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Legal, Official, & Administrative Documents",
+    "prompt_exercise": "Write a story framed by a legal document: a Will and Testament, a marital contract (prenup), a legal appeal, an estate inventory, or a divorce decree."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Legal, Official, & Administrative Documents",
+    "prompt_exercise": "Use official reports as a structure: a police report, a security incident report, a noise complaint, a suspicious wildlife activity report, a workplace employee assessment, a nonprofit donor report, or a business plan."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Legal, Official, & Administrative Documents",
+    "prompt_exercise": "Write an eviction notice, an application for political asylum, or a currency transaction report for a large bank withdrawal/deposit."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Reference & Indexical Forms",
+    "prompt_exercise": "Write a piece in the form of an index (e.g., 'The Index,' 'An Index of How Our Family Was Killed'), a glossary, a lexicon (e.g., 'Words for Snow'), a dictionary excerpt, or a compendium."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Reference & Indexical Forms",
+    "prompt_exercise": "Write a narrative structured as a component of a book (paratext): an Acknowledgement, a Table of Contents, a Liner Note, a Contributor's Note, a Disclaimer, an Introduction, or a Note on the Type."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Reference & Indexical Forms",
+    "prompt_exercise": "Write a fictional encyclopedia entry or Wikipedia entry."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Scientific, Medical, & Theoretical Forms",
+    "prompt_exercise": "Write a narrative using scientific or medical reporting forms: a case study ('Phantoms'), a measurement scale ('The Pain Scale'), a statistical compendium, a medical discharge report, or a psych evaluation."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Scientific, Medical, & Theoretical Forms",
+    "prompt_exercise": "Write a piece structured as theoretical problems for self-study, a math theorem and notes, a variant table, or a drug facts reference."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Surveys, Lists, & Catalogs",
+    "prompt_exercise": "Write a piece as a customer satisfaction survey, a questionnaire, or a quiz (e.g., 'Parent Readiness Quiz,' 'Can This Troubled Marriage Be Saved?: A Quiz') that tells a personal story through the responses."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Surveys, Lists, & Catalogs",
+    "prompt_exercise": "Write a story using itemized lists: a recipe, a seasonal advice column, safety tips ('To Reduce Your Likelihood of Murder'), a to-do list, a shopping list, a list of things done after rejections, a list of physical injuries ('12 Things I Can Tell You About Cutting'), or a list of discarded notions."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Surveys, Lists, & Catalogs",
+    "prompt_exercise": "Write a list detailing '25 Reasons to Attend the Gala,' or 'Things That Went Wrong Thus Far,' structuring the items to form a continuous narrative."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Surveys, Lists, & Catalogs",
+    "prompt_exercise": "Write a narrative structured as a credit card statement ('Recent Activity'), a list of remarks made by an immigrant mother about babies, or a publisher's spring catalog."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Surveys, Lists, & Catalogs",
+    "prompt_exercise": "Write a personal fitness goals questionnaire, a Hobby Lobby supply room inventory, or a list of '20 epigraphs I almost put in a poetry chapbook before I stopped huffing bath salts.'"
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Surveys, Lists, & Catalogs",
+    "prompt_exercise": "Write a list of 'fortune cookie fortunes that actually happened' or '22 things you did instead of writing a memoir.'"
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Journal & Log Forms",
+    "prompt_exercise": "Write a narrative structured as a journal or log: a diary entry, a Captain's log, a Pilot's log, a nightly log (e.g., 'The Noises from the Neighbors Upstairs'), a travel diary, or a dream journal."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Web & Media Forms",
+    "prompt_exercise": "Write a fictional piece structured as a website, a Google Map entry, a Facebook post with comments, spam, a Nextdoor.com post, an internet banner, a YouTube comment, or a subreddit chat transcript."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Transcripts & Speeches",
+    "prompt_exercise": "Write a narrative using a transcript format: a TV transcript, a dictation transcript, an informational video transcript, a phone text transcript, or 'Why I didn't graduate' graduation speech transcript."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Transcripts & Speeches",
+    "prompt_exercise": "Write a piece structured as a keynote speech, a political stump speech, lecture notes, or neighborhood garden club monthly minutes."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Exhibits & Catalogs",
+    "prompt_exercise": "Write a narrative structured as a museum exhibit brochure (e.g., 'The Extinction Museum: Exhibit #71'), an ancient text, or an Artist Statement."
+  },
+  {
+    "category": "Category 1: Form and Structure Imitation",
+    "sub_category": "Miscellaneous Administrative Forms",
+    "prompt_exercise": "Write a piece structured as a retirement community newsletter, a GoFundMe profile, World of Warcraft guild rules, a Ketosis and Halitosis report, or an Amazon.com wedding registry."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Stylistic Manipulation",
+    "prompt_exercise": "Write a poem or prose piece of a specified length (x lines or x words) using words of only one syllable."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Stylistic Manipulation",
+    "prompt_exercise": "Write a flash fiction piece that uses **conduplicatio** (repeating the same word or phrase) repeatedly as a tool to build motion and texture throughout the narrative."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Stylistic Manipulation",
+    "prompt_exercise": "Write a flash fiction piece using **parataxis**, where all sentences carry the same weight, using few clauses or subordinating conjunctions, achieving a flat, declarative, and often bleak tone."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Stylistic Manipulation",
+    "prompt_exercise": "Write a flash fiction piece using **hypotaxis**, ensuring clauses are subordinated to one another to clearly point out what the reader should focus on, giving an emotional or hierarchical weight to the information."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Stylistic Manipulation",
+    "prompt_exercise": "Choose an abandoned draft of a poem and revise it by changing its title. Observe how creating a new title raises the tension and provides a new frame for the reader to enter the poem."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Stylistic Manipulation",
+    "prompt_exercise": "Revise and edit a recent piece of prose with an eye to removing 'emotional artifice'—platitudes or generalized feelings that hide central depth, complexity, or fear."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Stylistic Manipulation",
+    "prompt_exercise": "Write a poem that combines two different types of emotions that you might not expect to go next to each other (e.g., confusion to wonder, anger to quiet reflection). If unsure where to start, think of different speech types and structure the poem accordingly (e.g., start with a joke, end with a prayer)."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Point of View & Voice",
+    "prompt_exercise": "Write a story in the persona of a character from mythology or fairy tales."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Point of View & Voice",
+    "prompt_exercise": "Write your obituary from the perspective of a pet dog or cat."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Point of View & Voice",
+    "prompt_exercise": "Write in the voice of a character with whom you are in conflict or someone who disturbs, worries, or is mysterious to you. Use a situation you don't understand."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Point of View & Voice",
+    "prompt_exercise": "Name your alter-ego, describe her in detail, and then write a piece entirely in that voice."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Point of View & Voice",
+    "prompt_exercise": "Write a story from the perspective of one speaker that shows the character changing through their voice. Focus on how the character sees the world to demonstrate their evolution."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Point of View & Voice",
+    "prompt_exercise": "Write a story about an ordinary event from the perspective of an animal (e.g., a cockroach, a puppy, a dragonfly)."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Point of View & Voice",
+    "prompt_exercise": "Experiment with Reader/Protagonist close third person point of view."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Structural & Pacing Shifts",
+    "prompt_exercise": "Write a scene or narrative using a **descriptive pause**—an abrupt interruption that draws attention to surface or texture, changing the pace or movement of the scene."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Structural & Pacing Shifts",
+    "prompt_exercise": "Write a story that takes place over exactly six real-time seconds."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Structural & Pacing Shifts",
+    "prompt_exercise": "Write many repetitions of the same scene, with minor adjustments each time, but let one version pivot from banal to grand."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Structural & Pacing Shifts",
+    "prompt_exercise": "Write a story that has no conflict, using the exercise to understand what conflict truly is."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Structural & Pacing Shifts",
+    "prompt_exercise": "Make use of **flash-forward (prolepsis)**, interrupting the current narrative time to advance the plot forward in time."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Structural & Pacing Shifts",
+    "prompt_exercise": "Write a flash fiction piece where rich memory from childhood is the priming description, and then shift gear abruptly to a second character and dialogue. This shift should create the story."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Structural & Pacing Shifts",
+    "prompt_exercise": "Write a flash fiction piece that exhibits or makes use of the moment *before* lying or confessing love, where everything signifies and memory sharpens."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Structural & Pacing Shifts",
+    "prompt_exercise": "Write about Rilke’s belief 'in the possibility of love in a climate of death,' focusing on what this concept looks like in a narrative context."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Imagery and Detail",
+    "prompt_exercise": "Write about a photograph you love. Describe it in detail, focusing only on what you can see inside the frame, without mentioning that it is a photograph."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Imagery and Detail",
+    "prompt_exercise": "Describe a house from your childhood using **synesthesia**, mingling sounds, colors, tastes, and touch in the descriptions."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Imagery and Detail",
+    "prompt_exercise": "Describe a room (perhaps a dull classroom) from the perspective of a parent who has just found out their child was killed in war, demonstrating how we 'see feelingly.'"
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Imagery and Detail",
+    "prompt_exercise": "Write a poem that differentiates between a **detail** (a dandelion on the sidewalk) and an **image** (a dandelion inked on a friend’s bicep that moves with her body)."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Imagery and Detail",
+    "prompt_exercise": "Focus on using **controlled, powerful details** to compress a short narrative of up to three pages, aiming for reverberation rather than extensive plot."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Dialogue Focus",
+    "prompt_exercise": "Write a story entirely in dialogue, letting the speech acts convey a sense of motion, plot advancement, or character revelation (e.g., two friends burying a body, a couple deciding against marriage)."
+  },
+  {
+    "category": "Category 2: Core Craft Elements and Techniques",
+    "sub_category": "Dialogue Focus",
+    "prompt_exercise": "Write a story in which a protagonist’s hidden identity is only revealed through subtle clues in **dialogue and physical gestures** (the 'show, don’t tell' technique)."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Intimate Self-Revelation",
+    "prompt_exercise": "Write about an obsession."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Intimate Self-Revelation",
+    "prompt_exercise": "Start a piece with the line: 'I never told my mother…'"
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Intimate Self-Revelation",
+    "prompt_exercise": "Write an apology."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Intimate Self-Revelation",
+    "prompt_exercise": "Write about a memory that you (the real or a fictive you) carry alone."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Intimate Self-Revelation",
+    "prompt_exercise": "Tell a story about your name."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Intimate Self-Revelation",
+    "prompt_exercise": "Start a piece with the line: 'The last time I saw [put a name here]…'"
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Intimate Self-Revelation",
+    "prompt_exercise": "Write a piece where self-revelation fails because the personal voice does not scrutinize the connection between observer and observed. Write this on your wrist in black pen, look at your family, and smile."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Intimate Self-Revelation",
+    "prompt_exercise": "Write a flash fiction piece or list flash about something you did to get attention as a child. If you were 'perfect,' write a list flash of things other kids did to get attention, using that list as the title without commenting on it in the text."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Psychological and Emotional States",
+    "prompt_exercise": "Write about **guilt** without using that word. Pull three random objects from a dresser drawer (e.g., a broken necklace, red silk panties, an expired driver’s license) and include all three (as any part of speech) in a poem or short-short essay. End with a question you do *not* know the answer to."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Psychological and Emotional States",
+    "prompt_exercise": "Choose an organ from your body (but do not name it). Allow the organ to describe how it feels living inside your body."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Psychological and Emotional States",
+    "prompt_exercise": "Develop a metaphor for an abstract emotion (e.g., 'Grief is a leaky canoe'). Write a piece where the metaphor dictates the story."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Psychological and Emotional States",
+    "prompt_exercise": "Write a piece in which the edge between rumor and reality is blurred or revealed as negligible."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Psychological and Emotional States",
+    "prompt_exercise": "Write about a challenging moment you faced recently and the insights you took away from it, demonstrating how stories develop from small moments."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Psychological and Emotional States",
+    "prompt_exercise": "Write about what you always knew, or sensed, without ever having learned."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Psychological and Emotional States",
+    "prompt_exercise": "Write a story that undermines something you believe in."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Scrutiny of Self and Social Scripts",
+    "prompt_exercise": "Recollect five events from any point in your life where your behavior aimed to please or conform with social scripts. Write them down as lists, including details, and then choose one to develop into a poem with an eye toward the strangest estrangement."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Scrutiny of Self and Social Scripts",
+    "prompt_exercise": "Write into or about a space in which you (or someone you love) enacted 'cool-girlness' (a persona designed to please or conform to the male gaze). Look in the mirror, acknowledge your performance, and tell the story without writing about someone you hate or resent."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Scrutiny of Self and Social Scripts",
+    "prompt_exercise": "Write an essay that catalogs a history of your **physical injuries** and explores how you have confronted adversity ('Scarification'). Identify similarities that connect the various accounts and trace any narrative arc in this register."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Trauma and Adversity",
+    "prompt_exercise": "When dealing with a traumatic event, write instead about the **before or the after**. Describe the self (how you looked, walked, thought) before the event, and then write a new piece describing the self after the event, using context and who you have become to help find the appropriate tone."
+  },
+  {
+    "category": "Category 3: Subjective and Thematic Exploration",
+    "sub_category": "Trauma and Adversity",
+    "prompt_exercise": "Write a piece where the secret, unrevealed epigraph is Sigmund Freud's statement: 'Our own death is indeed, unimaginable, and whenever we make the attempt to imagine it we can perceive that we really survive as spectators.'"
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Literary/Textual Inspiration",
+    "prompt_exercise": "Choose a poem you love and write your own version of it ('New Bones'), following the original structure (e.g., meter, rhyme scheme, stanzas) while adding a new perspective or narrative."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Literary/Textual Inspiration",
+    "prompt_exercise": "Use a line or fragment from a writer (e.g., 'How about the deity responsible for me?—why should it not move me through the realm, escort me to the other side of the predicament?'; 'Get myself endeared I should, endorsed with a day in mind. This day in Wednesday.'; 'An entire formula for feeling good…') as a starting point for a poem, essay, or fiction piece."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Literary/Textual Inspiration",
+    "prompt_exercise": "Write an essay about a book that was a **formative influence** on you as a writer. Detail what helped you see yourself or your writing in a new way."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Literary/Textual Inspiration",
+    "prompt_exercise": "Use text found in a piece of junk mail (real or virtual) to craft a story or poem."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Conceptual and Philosophical",
+    "prompt_exercise": "Apply the logic of myth to unstable personal or public narratives ('Mythological memory'). Frame a personal tangle as an easy way to divine meaning, perhaps referencing Orpheus or Salome."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Conceptual and Philosophical",
+    "prompt_exercise": "Write a list poem, an incantation, or outline a curriculum for an **ars oblivionis** ('an art for loosening the hand of collective thought'), inspired by the paradoxical relationship between forgiveness, vengeance, and forgetting."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Conceptual and Philosophical",
+    "prompt_exercise": "Write a poem about the metonym for the place you call home (e.g., the mango in diasporic literature). The poem should embrace and complicate what that symbol represents."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Conceptual and Philosophical",
+    "prompt_exercise": "Write a series of scenes in a personal essay that illustrate a time in your life when you were **bewildered**. Explore how bewilderment can act as an approach to resolve the unresolvable and what you learned from being perplexed."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Conceptual and Philosophical",
+    "prompt_exercise": "Write a poem that sets up an **argument in the first sentence** and then proceeds to test that thesis through rhetorical devices and concrete imagery."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Formal and Rhetorical Argument",
+    "prompt_exercise": "Write an essay or story that subverts the formal expectation of a prose piece by using line breaks, known as a **prose poem**. Focus on making the prose sing rather than merely explain, challenging the habitual expectation that prose will explain."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Formal and Rhetorical Argument",
+    "prompt_exercise": "Write an essay using hyperpersonal information and narrative, presented as subverted advice or a 'how-to' that is theoretically impossible to follow ('Op-ed / Social Commentary' style)."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Art and Nature Observation",
+    "prompt_exercise": "Commune with nature and write an essay about a time you found knowledge in that encounter ('Foraging'). Reflect on how the experience affected your relationship with nature."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Art and Nature Observation",
+    "prompt_exercise": "Using questions from a nature study handbook (e.g., 'How does a hen look when standing in the rain?'), write a poem, integrating your own experiences to reflect on the concepts raised by the questions."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Art and Nature Observation",
+    "prompt_exercise": "Pick a detail from a painting (e.g., RB Kitaj’s 'Land of Lakes, 1974') and write a piece that focuses only on this detail as a form of ekphrasis."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Art and Nature Observation",
+    "prompt_exercise": "Go to a Salvation Army, Project Safe, or equivalent charitable institution and 'rescue' an abandoned object. Write a story or poem about the object."
+  },
+  {
+    "category": "Category 4: Source Material Transformation and Juxtaposition",
+    "sub_category": "Overlooked Narratives",
+    "prompt_exercise": "Write a story that steps into the life of an **overlooked character** from fiction or literary history (e.g., Branwell Brontë). Explore what you imagine as their true personality and how it differs from established narratives."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Word/Length Constraints",
+    "prompt_exercise": "Perform the **200/50 Exercise**: Write a piece of exactly 200 words, broken into four segments of no more than 50 words each. The constraints are designed to enforce rising action and overcome writerly self-consciousness, allowing a 'less conscious, more playful part' of the mind to step forward."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Word/Length Constraints",
+    "prompt_exercise": "Write the first five hundred words for an Orwellian story or novel that establishes the new rules for an alternate reality, focusing on creating tension, setting, and tone in a compressed space."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Word/Length Constraints",
+    "prompt_exercise": "Write a **short short story** of up to three pages that compresses a narrative through controlled, powerful details."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Word/Length Constraints",
+    "prompt_exercise": "Invent a 'zip ode,' an ode to where you live structured by your zip code. Write your zip code down the left side of the page. Each number is the required word count for that line. If there is a zero, it is a wild card allowing any number of words or sounds between zero and nine."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Composition Method Constraints",
+    "prompt_exercise": "Dictate the first draft of a story into a phone without stopping or proofreading to encourage messiness and break apart your usual writing process."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Composition Method Constraints",
+    "prompt_exercise": "Write a poem in a column format (a narrow space), describing how you are affected by certain types of weather, to reflect a feeling of being confined."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Composition Method Constraints",
+    "prompt_exercise": "Write two paragraphs about the same topic, one 'walled' (dense, enclosed), the other 'fenestrated' (allowing light and white space, writing through a window opening), noticing your use of sentences, clauses, and rhetorical figures in each."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Composition Method Constraints",
+    "prompt_exercise": "Write a poem immediately after watching (or even while watching) a good movie, a play, a concert, or a TV season finale. Use the fast, complicated energy generated by the performance as momentum for your writing."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Composition Method Constraints",
+    "prompt_exercise": "Play 'The Poetry Game' (with at least one other person or using books/magazines). Each person gives a few random words, creating a list of fresh vocabulary. Write a poem on the spot using those specific words somewhere in the text, using the challenge of incorporating unusual words."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Composition Method Constraints",
+    "prompt_exercise": "Retrieve an old photograph (an actual artifact, not digital). Set a timer for five minutes. Study the photograph intently, taking in every detail, texture, and inferred smell/sound. When the timer rings, turn the photo face down and begin to write, capturing everything observed and inferred as quickly and exhaustively as possible."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Composition Method Constraints",
+    "prompt_exercise": "Take a sheet of paper and fold it in half twice (creating eight facets). Number each facet. With the paper folded so only one facet is visible, walk around town and write quickly and observationally, using what you see, hear, or imagine you hear, until that facet is full. Repeat 8 times. Use 'online language' (OMG, IRL, U) as if you are texting someone about the strangeness of your day."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Process Alteration",
+    "prompt_exercise": "Engage in an act of **selective erasure** (e.g., from the newspaper, a political speech, or an outdated legal document) by removing all but the remaining text with a marker or colored pencil."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Process Alteration",
+    "prompt_exercise": "Perform a two-step character exercise: 1) Make up a character and write their obituary, including all important life facts. 2) Write a single, random, non-dramatic moment (a scene) from that person's life that reflects who they were, how they acted, and how they lived, without making any mention of the facts or details contained in the obituary."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Process Alteration",
+    "prompt_exercise": "Go to a public place (e.g., a subway station, a bus, an office waiting room) and, with your notepad or laptop open, begin to write (without talking) entirely from the point of view of this person (e.g., if they are a character in a novel or a professional)."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Setting Constraints",
+    "prompt_exercise": "Write a story set entirely in an unusual, restricted, or extreme setting (e.g., the belly of a whale, as in *The Swallowed Man*). Use a first-person perspective to slowly unfurl the narrative, telling the reader how and why the protagonist is found there, maintaining a sense of determination and urgency."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Setting Constraints",
+    "prompt_exercise": "Write a story focusing on an interior setting (e.g., 'The basement')."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Setting Constraints",
+    "prompt_exercise": "Write a scene that takes place in a setting as a character or protagonist (e.g., your childhood bedroom, the backseat of a car, a secret hide-out in the woods). Make a list of sensory impressions and use verbs to convey the setting's feel, empowering or disempowering it by degrees of immersiveness."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Narrative Advancement Constraints",
+    "prompt_exercise": "Advance a flash fiction narrative through **detention notices**."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Narrative Advancement Constraints",
+    "prompt_exercise": "Advance a flash fiction narrative through **train stations** along a coast you wanted to visit, or have visited."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Narrative Advancement Constraints",
+    "prompt_exercise": "Advance a flash fiction narrative through French words learned during a childhood sabbatical."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Narrative Advancement Constraints",
+    "prompt_exercise": "Advance a flash fiction narrative through **song lyrics** (even banal ones like 'Happy Birthday')."
+  },
+  {
+    "category": "Category 5: Constraint and Process Alteration",
+    "sub_category": "Narrative Advancement Constraints",
+    "prompt_exercise": "Advance a flash fiction narrative through the **dance steps** of a traditional folk dance, using the sequence to play with imagery from another time and place."
+  }
+]
