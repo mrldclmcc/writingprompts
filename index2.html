@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Writing Prompts</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #ffffff;
+            color: #000000;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 4rem;
+            gap: 2rem;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            flex: 1;
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .icon-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+            position: relative;
+            opacity: 0.6;
+        }
+
+        .icon-btn:hover {
+            opacity: 1;
+            background: #f5f5f5;
+        }
+
+        .icon-btn:active {
+            transform: scale(0.95);
+        }
+
+        .icon-btn svg {
+            width: 20px;
+            height: 20px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+        }
+
+        .meta {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #999;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeIn 0.6s ease forwards 0.2s;
+            line-height: 1.6;
+        }
+        
+        .meta .category {
+            display: block;
+            margin-bottom: 0.25rem;
+            color: #666;
+        }
+        
+        .meta .subcategory {
+            display: block;
+            color: #999;
+        }
+
+        .prompt {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            margin-bottom: 3rem;
+            opacity: 0;
+            animation: fadeIn 0.6s ease forwards 0.4s;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 300px;
+            padding: 1.5rem;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            line-height: 1.8;
+            resize: vertical;
+            transition: all 0.2s ease;
+            opacity: 0;
+            animation: fadeIn 0.6s ease forwards 0.6s;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #000;
+            box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .copy-btn {
+            margin-top: 1.5rem;
+            padding: 0.875rem 2rem;
+            background: #000;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            opacity: 0;
+            animation: fadeIn 0.6s ease forwards 0.8s;
+        }
+
+        .copy-btn:hover {
+            background: #333;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .copy-btn:active {
+            transform: translateY(0);
+        }
+
+        .copy-btn.copied {
+            background: #4CAF50;
+        }
+
+        .menu-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(4px);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            z-index: 999;
+        }
+
+        .menu-overlay.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .menu-panel {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            max-width: 500px;
+            height: 100%;
+            background: #fff;
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+            overflow-y: auto;
+            box-shadow: -4px 0 24px rgba(0, 0, 0, 0.1);
+        }
+
+        .menu-panel.active {
+            transform: translateX(0);
+        }
+
+        .menu-header {
+            padding: 2rem;
+            border-bottom: 1px solid #e0e0e0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .menu-header h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .menu-content {
+            padding: 2rem;
+        }
+
+        .category-group {
+            margin-bottom: 2rem;
+        }
+
+        .category-title {
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            margin-top: 1rem;
+            color: #000;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #000;
+        }
+
+        .subcategory-group {
+            margin-bottom: 1.5rem;
+            padding-left: 1rem;
+        }
+
+        .subcategory-title {
+            font-size: 0.8rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #999;
+        }
+
+        .prompt-item {
+            padding: 0.75rem 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 0.875rem;
+            line-height: 1.4;
+            border: 1px solid transparent;
+        }
+
+        .prompt-item:hover {
+            background: #f5f5f5;
+            border-color: #e0e0e0;
+        }
+
+        .prompt-item:active {
+            transform: scale(0.98);
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 2rem 1.5rem;
+            }
+
+            h1 {
+                font-size: 1.25rem;
+            }
+
+            .prompt {
+                font-size: 1.125rem;
+            }
+
+            .menu-panel {
+                max-width: 100%;
+            }
+        }
+
+        .tooltip {
+            position: absolute;
+            bottom: 100%;
+            right: 0;
+            background: #000;
+            color: #fff;
+            padding: 0.5rem 0.75rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s ease;
+            margin-bottom: 0.5rem;
+        }
+
+        .icon-btn:hover .tooltip {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Creative Writing Prompts</h1>
+            <div class="header-actions">
+                <button class="icon-btn" id="shuffleBtn" aria-label="Random prompt">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6"/>
+                    </svg>
+                    <span class="tooltip">Random</span>
+                </button>
+                <button class="icon-btn" id="menuBtn" aria-label="Browse prompts">
+                    <svg viewBox="0 0 24 24">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <span class="tooltip">Browse</span>
+                </button>
+            </div>
+        </header>
+
+        <main>
+            <div class="meta" id="meta"></div>
+            <div class="prompt" id="prompt"></div>
+            <textarea id="response" placeholder="Begin writing..."></textarea>
+            <button class="copy-btn" id="copyBtn">Copy All</button>
+        </main>
+    </div>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <div class="menu-panel" id="menuPanel">
+        <div class="menu-header">
+            <h2>Browse Prompts</h2>
+            <button class="icon-btn" id="closeMenuBtn" aria-label="Close menu">
+                <svg viewBox="0 0 24 24">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <div class="menu-content" id="menuContent"></div>
+    </div>
+
+    <script>
+        let prompts = [];
+        let currentPrompt = {};
+        const PROMPT_FILE = 'prompts.json'; // New JSON file name
+
+        function getRandomPrompt() {
+            const index = Math.floor(Math.random() * prompts.length);
+            return prompts[index];
+        }
+
+        function displayPrompt(prompt) {
+            currentPrompt = prompt;
+            const metaDiv = document.getElementById('meta');
+            const promptDiv = document.getElementById('prompt');
+            
+            metaDiv.innerHTML = `<span class="category">${prompt.category}</span><span class="subcategory">${prompt.sub_category}</span>`;
+            promptDiv.textContent = prompt.prompt_exercise;
+            document.getElementById('response').value = ''; // Clear textarea
+        }
+
+        function createMenuItem(prompt) {
+            const item = document.createElement('div');
+            item.classList.add('prompt-item');
+            item.textContent = prompt.prompt_exercise;
+            item.addEventListener('click', () => {
+                displayPrompt(prompt);
+                closeMenu();
+            });
+            return item;
+        }
+
+        function renderMenu() {
+            const menuContent = document.getElementById('menuContent');
+            menuContent.innerHTML = ''; // Clear previous content
+
+            // Group prompts by category and sub_category
+            const groupedPrompts = prompts.reduce((acc, prompt) => {
+                if (!acc[prompt.category]) {
+                    acc[prompt.category] = {};
+                }
+                if (!acc[prompt.category][prompt.sub_category]) {
+                    acc[prompt.category][prompt.sub_category] = [];
+                }
+                acc[prompt.category][prompt.sub_category].push(prompt);
+                return acc;
+            }, {});
+
+            // Render the menu structure
+            for (const category in groupedPrompts) {
+                const categoryGroup = document.createElement('div');
+                categoryGroup.classList.add('category-group');
+                
+                const categoryTitle = document.createElement('h3');
+                categoryTitle.classList.add('category-title');
+                categoryTitle.textContent = category;
+                categoryGroup.appendChild(categoryTitle);
+
+                for (const subcategory in groupedPrompts[category]) {
+                    const subcategoryGroup = document.createElement('div');
+                    subcategoryGroup.classList.add('subcategory-group');
+                    
+                    const subcategoryTitle = document.createElement('h4');
+                    subcategoryTitle.classList.add('subcategory-title');
+                    subcategoryTitle.textContent = subcategory;
+                    subcategoryGroup.appendChild(subcategoryTitle);
+
+                    groupedPrompts[category][subcategory].forEach(prompt => {
+                        subcategoryGroup.appendChild(createMenuItem(prompt));
+                    });
+
+                    categoryGroup.appendChild(subcategoryGroup);
+                }
+                menuContent.appendChild(categoryGroup);
+            }
+        }
+
+        async function loadPrompts() {
+            try {
+                // Fetch the external JSON file
+                const response = await fetch(PROMPT_FILE);
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                prompts = await response.json();
+                
+                // Initial display
+                if (prompts.length > 0) {
+                    displayPrompt(getRandomPrompt());
+                    renderMenu();
+                } else {
+                     document.getElementById('prompt').textContent = "The prompt file is empty.";
+                }
+            } catch (error) {
+                console.error("Could not load prompts from " + PROMPT_FILE, error);
+                document.getElementById('prompt').textContent = `Error loading prompts. Please ensure '${PROMPT_FILE}' is in the same directory and is valid JSON.`;
+            }
+        }
+
+        function openMenu() {
+            document.getElementById('menuOverlay').classList.add('active');
+            document.getElementById('menuPanel').classList.add('active');
+        }
+
+        function closeMenu() {
+            document.getElementById('menuOverlay').classList.remove('active');
+            document.getElementById('menuPanel').classList.remove('active');
+        }
+
+        // Event Listeners
+        document.getElementById('shuffleBtn').addEventListener('click', () => {
+            displayPrompt(getRandomPrompt());
+        });
+
+        document.getElementById('menuBtn').addEventListener('click', openMenu);
+        document.getElementById('closeMenuBtn').addEventListener('click', closeMenu);
+        document.getElementById('menuOverlay').addEventListener('click', closeMenu);
+
+        document.getElementById('copyBtn').addEventListener('click', async () => {
+            const response = document.getElementById('response').value;
+            const text = `Category: ${currentPrompt.category}\nSub-category: ${currentPrompt.sub_category}\n\nPrompt:\n${currentPrompt.prompt_exercise}\n\nResponse:\n${response}`;
+
+            try {
+                // Use navigator.clipboard.writeText for modern browsers
+                await navigator.clipboard.writeText(text);
+                const btn = document.getElementById('copyBtn');
+                btn.textContent = 'Copied!';
+                btn.classList.add('copied');
+                setTimeout(() => {
+                    btn.textContent = 'Copy All';
+                    btn.classList.remove('copied');
+                }, 2000);
+            } catch (err) {
+                // Fallback for older browsers
+                console.error('Failed to copy:', err);
+                // Optionally add an alert or fallback copy mechanism
+                alert("Failed to copy text. Please select and copy manually.");
+            }
+        });
+
+        // Start loading the prompts
+        loadPrompts();
+    </script>
+</body>
+</html>
